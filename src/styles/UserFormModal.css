@@ -41,3 +41,8 @@ input {
   color: red;
   font-size: 12px;
 }
+
+.field-error {
+  color: red;
+  font-size: 12px;
+}
