@@ -43,10 +43,10 @@ export default function UserFormModal({ user, onClose, onSave }) {
     try {
       const payload = {
         name: `${firstName.trim()}${
-          lastName.trim() ? " " + lastName.trim() : ""
+          lastName.trim() ? " " + lastName.trim() : " -"
         }`,
         email: email.trim(),
-        company: { name: department.trim() },
+        company: { name: department.trim() ? department.trim() : "-" },
       };
       await onSave(payload);
       onClose();
@@ -69,7 +69,7 @@ export default function UserFormModal({ user, onClose, onSave }) {
               onChange={(e) => setFirstName(e.target.value)}
             />
             {errors.firstName && (
-              <div className="field-error">{errors.firstName}</div>
+              <div className="field-error">*{errors.firstName}</div>
             )}
           </label>
           <label>
@@ -82,7 +82,7 @@ export default function UserFormModal({ user, onClose, onSave }) {
           <label>
             Email
             <input value={email} onChange={(e) => setEmail(e.target.value)} />
-            {errors.email && <div className="field-error">{errors.email}</div>}
+            {errors.email && <div className="field-error">*{errors.email}</div>}
           </label>
           <label>
             Department
