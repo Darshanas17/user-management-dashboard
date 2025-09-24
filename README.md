@@ -50,7 +50,7 @@ Develop a simple web application where users can view, add, edit, and delete use
 * **State Management:** `useState` & `useEffect` hooks
 * **Data Handling:** `fetch` API for API requests
 * **UI Enhancements:**
-  * Loading spinners: `react-loader-spinner`
+  * Loading spinners: `react-spinner`
   * Icons: `react-icons`
 
 ---
@@ -114,3 +114,4 @@ Navigate to [http://localhost:3000](http://localhost:3000)
 * Integrate a **real backend** with database for persistent user management.
 * Add **authentication & role-based access** for secure operations.
 * Implement **server-side pagination and filtering** for better performance with large datasets.
+
