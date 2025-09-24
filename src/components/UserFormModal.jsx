@@ -30,8 +30,10 @@ export default function UserFormModal({ user, onClose, onSave }) {
   function validate() {
     const errs = {};
     if (!firstName.trim()) errs.firstName = "First name is required";
+    if (!lastName.trim()) errs.lastName = "Last name is required";
     if (!email.trim()) errs.email = "Email is required";
     else if (!/^\S+@\S+\.\S+$/.test(email)) errs.email = "Email is invalid";
+    if (!department.trim()) errs.department = "Department is required";
     setErrors(errs);
     return Object.keys(errs).length === 0;
   }
@@ -78,6 +80,9 @@ export default function UserFormModal({ user, onClose, onSave }) {
               value={lastName}
               onChange={(e) => setLastName(e.target.value)}
             />
+            {errors.lastName && (
+              <div className="field-error">*{errors.lastName}</div>
+            )}
           </label>
           <label>
             Email
@@ -90,6 +95,9 @@ export default function UserFormModal({ user, onClose, onSave }) {
               value={department}
               onChange={(e) => setDepartment(e.target.value)}
             />
+            {errors.department && (
+              <div className="field-error">*{errors.department}</div>
+            )}
           </label>
 
           <div className="modal-actions">
