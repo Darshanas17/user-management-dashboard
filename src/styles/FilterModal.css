@@ -1,0 +1,55 @@
+/* src/styles/FilterModal.css */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1200;
+  padding: 16px;
+}
+.modal-content {
+  width: 100%;
+  max-width: 480px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 18px;
+  box-shadow: 0 6px 20px rgba(2, 6, 23, 0.2);
+}
+.modal-content h3 {
+  margin: 0 0 12px 0;
+}
+.form label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: #0f172a;
+}
+.form input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #e6eef7;
+  border-radius: 6px;
+  margin-top: 6px;
+}
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 12px;
+}
+.btn {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+.btn.primary {
+  background: #2563eb;
+  color: #fff;
+}
+.btn.cancel {
+  background: #f1f5f9;
+  color: #0f172a;
+}

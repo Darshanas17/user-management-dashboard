@@ -1,0 +1,65 @@
+/* src/styles/UserTable.css */
+.table-wrapper {
+  overflow-x: auto;
+  margin-top: 16px;
+}
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+}
+.user-table th,
+.user-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #e6eef7;
+  text-align: left;
+  font-size: 14px;
+}
+.user-table th {
+  background: #f5f8fb;
+  font-weight: 600;
+  cursor: pointer;
+}
+.user-table tr:nth-child(even) td {
+  background: #fbfdff;
+}
+.user-table tr:hover td {
+  background: #f1f9ff;
+}
+
+.actions-cell {
+  display: flex;
+  gap: 8px;
+}
+.btn-edit {
+  cursor: pointer;
+  border: none;
+  color: #2563eb;
+  background: transparent;
+}
+.btn-delete {
+  cursor: pointer;
+  border: none;
+  color: #ef4444;
+  background: transparent;
+}
+.btn-edit:hover,
+.btn-delete:hover {
+  transform: scale(1.05);
+  color: black;
+}
+.btn-edit svg,
+.btn-delete svg {
+  width: 16px;
+  height: 16px;
+}
+
+@media (max-width: 720px) {
+  .user-table {
+    min-width: 600px;
+  }
+  .user-table th,
+  .user-table td {
+    min-height: 75px;
+  }
+}

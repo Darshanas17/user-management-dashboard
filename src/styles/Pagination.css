@@ -1,0 +1,69 @@
+/* src/styles/Pagination.css */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 18px 0;
+  flex-wrap: wrap;
+}
+.pagination .left label {
+  font-size: 14px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.pagination select {
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #dbeafe;
+  background: #fff;
+}
+.pagination .center {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.pagination button {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #e6eef7;
+  background: #fbfdff;
+  cursor: pointer;
+}
+.pagination button:hover:not(:disabled) {
+  background: #2563eb;
+  color: #fff;
+  border-color: #2563eb;
+}
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.pagination button.active {
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  border-color: #2563eb;
+}
+.ellipse {
+  padding: 0 6px;
+  color: #94a3b8;
+}
+@media (max-width: 720px) {
+  .pagination {
+    gap: 6px;
+  }
+  .pagination .left {
+    order: 2;
+    width: 100%;
+  }
+  .pagination .center {
+    order: 1;
+    width: 100%;
+    justify-content: flex-start;
+    gap: 6px;
+  }
+}
